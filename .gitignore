@@ -2,3 +2,7 @@ target/
 .idea/
 .vscode/
 *.iml
+
+# macOS files
+.DS_Store
+**/.DS_Store
